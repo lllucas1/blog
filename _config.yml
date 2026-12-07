@@ -1,0 +1,8 @@
+title: Practical Templates & Guides
+description: Step-by-step guides, checklists and worked examples for freelancers and job seekers.
+baseurl: "/blog"
+url: "https://lllucas1.github.io"
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
