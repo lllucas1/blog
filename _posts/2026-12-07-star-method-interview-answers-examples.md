@@ -89,4 +89,6 @@ Say each story aloud two or three times. Time yourself. Check that:
 
 If you'd like a structured place to do all of this, the **[STAR Interview Story Bank](https://gpoplayer.gumroad.com/l/star-interview-story-bank)** is a printable PDF workbook with a skills map, STAR story cards, a question map to match stories to common questions, a worked example, a practice drill and a day-before checklist. Fill it in once and reuse it for every interview.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 More guides for job seekers and freelancers are on the [home page]({{ site.baseurl }}/).
