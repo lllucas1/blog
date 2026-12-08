@@ -91,3 +91,5 @@ Send a short recap the same day: the goals you agreed on and any follow-ups. The
 ## Want everything on paper?
 
 The **[Performance Review Self-Assessment Kit](https://gpoplayer.gumroad.com/l/self-assessment-kit)** (EUR 9, printable PDF) has a one-page meeting prep sheet, the evidence-hunt table, example phrases for six skill areas, answer templates for common self-review questions, a goals table, and a final checklist.
+
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
