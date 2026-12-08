@@ -91,4 +91,6 @@ This is the step most people skip, and the one that decides whether someone will
 
 The **[Job Reference Request Kit](https://gpoplayer.gumroad.com/l/reference-request-kit)** is a printable PDF with a scoring worksheet to choose your references, five request messages (manager, peer, lost contact, client, and re-asking someone), a fill-in reference brief, follow-up and thank-you messages, and a tracker.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 Still waiting to hear back after the interview? See [what to send after a job interview]({% post_url 2026-12-07-thank-you-email-after-interview-examples %}).
