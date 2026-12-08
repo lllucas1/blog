@@ -74,4 +74,6 @@ A perfect list doesn't help if the person on it is surprised by the call. Before
 
 The **[Job Reference Request Kit](https://gpoplayer.gumroad.com/l/reference-request-kit)** is a printable PDF with a worksheet to choose your references, five request messages (manager, peer, someone you lost touch with, client, re-asking), a one-page reference brief, follow-up and thank-you messages, and a tracker so nobody gets called by surprise.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 Also in the final stages? See [what to send after a job interview]({% post_url 2026-12-07-thank-you-email-after-interview-examples %}) and the [30-60-90 day plan example]({% post_url 2026-12-07-30-60-90-day-plan-example-for-interview %}).
