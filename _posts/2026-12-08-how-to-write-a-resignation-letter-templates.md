@@ -79,7 +79,7 @@ Use this when the relationship is formal or strained. It is polite and says noth
 - Get your last day **confirmed in writing**.
 - Write a handover document: open work, status, next step, who takes it, where the files are.
 - Ask your manager and a peer whether they'd be a reference later. Leaving well is the best time to ask; here's [how to ask someone to be a job reference]({% post_url 2026-12-07-how-to-ask-someone-to-be-a-job-reference %}).
-- Return equipment and access, and send short goodbye messages to your team and outside contacts on your last day.
+- Return equipment and access, and send short goodbye messages to your team and outside contacts on your last day ([4 goodbye email templates]({% post_url 2026-12-08-goodbye-email-to-coworkers-last-day %})).
 - Starting somewhere new? A [30-60-90 day plan]({% post_url 2026-12-07-30-60-90-day-plan-example-for-interview %}) helps you make a strong start.
 
 ## Want the full kit?
