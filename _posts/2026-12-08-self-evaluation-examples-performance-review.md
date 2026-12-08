@@ -106,3 +106,5 @@ Then start a new evidence list and add one line a week. Next year's self-evaluat
 ## Want the full kit?
 
 The **[Performance Review Self-Assessment Kit](https://gpoplayer.gumroad.com/l/self-assessment-kit)** (EUR 9, printable PDF) has the evidence-hunt table, example phrases for six skill areas in strong, honest and still-growing versions, answer templates for every common question, a goals table, a meeting prep sheet with questions to ask your manager, and a final checklist.
+
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
