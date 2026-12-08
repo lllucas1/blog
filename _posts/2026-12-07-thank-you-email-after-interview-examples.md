@@ -98,4 +98,6 @@ At the offer stage, many employers also ask for references. Our guide on [how to
 
 The **[Interview Follow-Up Email Kit](https://gpoplayer.gumroad.com/l/interview-follow-up-kit)** is a printable PDF with all of the messages above plus a few more (accepting an offer, withdrawing your application), a notes sheet to fill in right after the interview, and a tracker for every application.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 Preparing for the interview itself? See our examples for ["Tell me about a time you failed"]({% post_url 2026-12-07-tell-me-about-a-time-you-failed %}) and ["Tell me about a conflict with a coworker"]({% post_url 2026-12-07-tell-me-about-a-conflict-with-a-coworker %}).
