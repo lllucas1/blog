@@ -98,3 +98,5 @@ Haven't resigned yet? Start with [how to write a resignation letter]({% post_url
 ## Want the full exit kit?
 
 The **[Resignation Letter & Exit Kit](https://gpoplayer.gumroad.com/l/resignation-letter-kit)** (EUR 7, printable PDF) covers the whole exit: six resignation letter templates, a script for the conversation with your manager, replies to counteroffers and early-exit or stay-longer requests, a handover document template, goodbye messages for your team, a close colleague and clients, and an exit tracker.
+
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
