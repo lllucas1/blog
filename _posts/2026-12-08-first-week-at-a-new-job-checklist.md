@@ -73,4 +73,6 @@ For a full worked example of this structure, see the [30-60-90 day plan example]
 
 The **[30-60-90 Day Plan Kit](https://gpoplayer.gumroad.com/l/first-90-days-plan-kit)** is a printable PDF with a role research sheet, goal tables for each phase, a worked example, a one-page summary for interviews, and a review checklist for days 30, 60 and 90.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 Still in the interview stage? See [how to ask someone to be a job reference]({% post_url 2026-12-07-how-to-ask-someone-to-be-a-job-reference %}) and [what to send after a job interview]({% post_url 2026-12-07-thank-you-email-after-interview-examples %}).
