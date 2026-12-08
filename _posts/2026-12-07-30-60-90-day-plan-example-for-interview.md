@@ -86,4 +86,6 @@ The same plan becomes your first conversation with your new manager. Review it t
 
 The **[30-60-90 Day Plan Kit](https://gpoplayer.gumroad.com/l/first-90-days-plan-kit)** is a printable PDF with a role research sheet, phase pages with example goals and goal tables, first-month questions to ask, the full worked example, a one-page interview summary, and a review checklist for days 30, 60 and 90.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 After the interview, see [what to send after a job interview]({% post_url 2026-12-07-thank-you-email-after-interview-examples %}) and [how to ask someone to be a job reference]({% post_url 2026-12-07-how-to-ask-someone-to-be-a-job-reference %}).
