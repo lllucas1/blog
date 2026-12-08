@@ -92,3 +92,5 @@ Use your first 1:1 to agree on how you'll work: how often you meet, who owns the
 ## Want the full kit?
 
 The **[1:1 Meeting Kit for Employees](https://gpoplayer.gumroad.com/l/one-on-one-meeting-kit)** (EUR 7, printable PDF) has the prep routine, the agenda template, all 40 questions grouped by goal, six scripts for hard topics, a year-long notes log, and a first-1:1 checklist for a new job or new manager.
+
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
