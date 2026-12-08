@@ -84,6 +84,8 @@ Email is fine for most cases, especially early in the process. Pick up the phone
 
 Withdrawing is just one of the messages you'll need during a job search. The **[Interview Follow-Up Email Kit](https://gpoplayer.gumroad.com/l/interview-follow-up-kit)** is a printable PDF with the withdrawal template above plus thank-you notes, status checks, offer acceptance, asking for time to decide, replying to a rejection, a notes sheet and an application tracker.
 
+Need more than one? The **[Career Toolkit Bundle](https://gpoplayer.gumroad.com/l/career-toolkit-bundle)** has all seven career kits (interview, follow-up, references, 30-60-90 plan, 1:1s, self-review, resignation) for EUR 24 instead of EUR 55.
+
 Related guides:
 
 - [What to send after a job interview]({% post_url 2026-12-07-thank-you-email-after-interview-examples %})
