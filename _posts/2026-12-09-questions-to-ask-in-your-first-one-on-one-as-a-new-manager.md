@@ -79,7 +79,7 @@ The first 1:1 with a former teammate is the most awkward one. Name it instead of
 
 - On the other side of the table: [40 questions to ask your manager in a 1:1]({% post_url 2026-12-08-questions-to-ask-your-manager-in-a-one-on-one %}). Useful for seeing what good reports want from these meetings.
 - [First week at a new job: day-by-day checklist]({% post_url 2026-12-08-first-week-at-a-new-job-checklist %}), if you're a new manager at a new company.
-- Review season coming? Your reports will need [self-evaluation examples]({% post_url 2026-12-08-self-evaluation-examples-performance-review %}).
+- Review season coming? Your reports will need [self-evaluation examples]({% post_url 2026-12-08-self-evaluation-examples-performance-review %}), and you'll need [performance review phrases for managers]({% post_url 2026-12-09-performance-review-phrases-for-managers %}).
 
 ## Want the full toolkit?
 
