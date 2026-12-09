@@ -102,6 +102,7 @@ Then start a new evidence list and add one line a week. Next year's self-evaluat
 - New in the role? A [30-60-90 day plan]({% post_url 2026-12-07-30-60-90-day-plan-example-for-interview %}) sets goals your first review can measure.
 - The [STAR method]({% post_url 2026-12-07-star-method-interview-answers-examples %}) works for review examples too: situation, task, action, result.
 - Your [first week at a new job]({% post_url 2026-12-08-first-week-at-a-new-job-checklist %}) is the best time to start your evidence list.
+- Never scramble for examples again: keep a [brag document]({% post_url 2026-12-08-how-to-write-a-brag-document-template %}) all year.
 
 ## Want the full kit?
 
