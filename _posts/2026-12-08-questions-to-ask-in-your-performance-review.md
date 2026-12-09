@@ -87,6 +87,7 @@ Send a short recap the same day: the goals you agreed on and any follow-ups. The
 - [Self-evaluation examples for your performance review]({% post_url 2026-12-08-self-evaluation-examples-performance-review %}): the written part, with example answers.
 - New in the role? A [30-60-90 day plan]({% post_url 2026-12-07-30-60-90-day-plan-example-for-interview %}) gives you goals your first review can measure.
 - The [STAR method]({% post_url 2026-12-07-star-method-interview-answers-examples %}) also works for describing results in a review.
+- Aiming for a promotion? Start a [brag document]({% post_url 2026-12-08-how-to-write-a-brag-document-template %}) so your case is ready when you ask.
 
 ## Want everything on paper?
 
