@@ -89,6 +89,8 @@ After each meeting, spend three minutes writing down the decisions, your action 
 
 Use your first 1:1 to agree on how you'll work: how often you meet, who owns the agenda, how they like updates, and what success looks like in your first months. The [first-week checklist]({% post_url 2026-12-08-first-week-at-a-new-job-checklist %}) and a [30-60-90 day plan]({% post_url 2026-12-07-30-60-90-day-plan-example-for-interview %}) give you a head start on that conversation.
 
+Are you the new manager? See [15 questions for your first 1:1 as a new manager]({% post_url 2026-12-09-questions-to-ask-in-your-first-one-on-one-as-a-new-manager %}).
+
 ## Want the full kit?
 
 The **[1:1 Meeting Kit for Employees](https://gpoplayer.gumroad.com/l/one-on-one-meeting-kit)** (EUR 7, printable PDF) has the prep routine, the agenda template, all 40 questions grouped by goal, six scripts for hard topics, a year-long notes log, and a first-1:1 checklist for a new job or new manager.
