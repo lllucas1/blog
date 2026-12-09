@@ -98,6 +98,7 @@ Nothing in a review should be a surprise. If it is, that's a sign to give feedba
 ## Related reading
 
 - New to managing? Start with [15 questions for your first 1:1 as a new manager]({% post_url 2026-12-09-questions-to-ask-in-your-first-one-on-one-as-a-new-manager %}).
+- Between reviews: [how to give constructive feedback to an employee]({% post_url 2026-12-09-how-to-give-constructive-feedback-to-an-employee %}), with 8 examples.
 - Share these with your team: [self-evaluation examples]({% post_url 2026-12-08-self-evaluation-examples-performance-review %}) and [questions to ask in your performance review]({% post_url 2026-12-08-questions-to-ask-in-your-performance-review %}).
 
 ## Want the full kit?
